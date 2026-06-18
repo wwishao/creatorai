@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title data-en="CreatorAI Toolkit — Content Creation System" data-zh="CreatorAI 工具包 — 内容创作系统">CreatorAI Toolkit — Content Creation System</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23c9a96e' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m12 3-1.9 5.8a2 2 0 0 1-1.287 1.288L3 12l5.8 1.9a2 2 0 0 1 1.288 1.287L12 21l1.9-5.8a2 2 0 0 1 1.287-1.288L21 12l-5.8-1.9a2 2 0 0 1-1.288-1.287Z'/%3E%3Cpath d='M5 3v4'/%3E%3Cpath d='M19 17v4'/%3E%3Cpath d='M3 5h4'/%3E%3Cpath d='M17 19h4'/%3E%3C/svg%3E" type="image/svg+xml">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -63,7 +64,7 @@ nav .container{display:flex;justify-content:space-between;align-items:center}
 .prod-price .cur{font-size:1.1rem;color:#9ca3af}
 .feat-list{list-style:none;margin:1.2rem 0}
 .feat-list li{padding:0.4rem 0;color:#9ca3af;font-size:0.9rem;display:flex;align-items:flex-start;gap:0.5rem}
-.feat-list li::before{content:'';width:4px;height:4px;border-radius:50%;background:var(--gold);margin-top:0.55rem;flex-shrink:0}
+.feat-list li .lucide{width:14px;height:14px;stroke:var(--gold);margin-top:0.2rem;flex-shrink:0}
 /* Bundle */
 .bundle{background:linear-gradient(135deg,rgba(201,169,110,0.08),rgba(59,89,152,0.08));border:2px solid rgba(201,169,110,0.3);border-radius:14px;padding:2.5rem;text-align:center;position:relative;overflow:hidden}
 .bundle::after{content:'BEST';position:absolute;top:18px;right:-28px;background:var(--gold);color:#0f1117;font-size:0.7rem;font-weight:700;padding:0.25rem 2.5rem;transform:rotate(45deg);letter-spacing:1px}
@@ -94,6 +95,12 @@ footer p{font-size:0.82rem;color:#6b7280}
 .divider{height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.06),transparent)}
 [lang-hidden]{display:none!important}
 </style>
+<style>
+.lucide{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
+.prod-icon-wrap{width:40px;height:40px;border-radius:8px;background:rgba(201,169,110,0.12);display:flex;align-items:center;justify-content:center;margin-bottom:1rem}
+.prod-icon-wrap .lucide{width:20px;height:20px;stroke:var(--gold)}
+</style>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
 </head>
 <body>
 
@@ -165,7 +172,7 @@ footer p{font-size:0.82rem;color:#6b7280}
     </div>
     <div class="grid-2">
       <div class="prod-card">
-        <div class="prod-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 9h16M9 4v16"/></svg></div>
+        <div class="prod-icon-wrap"><i data-lucide="library"></i></div>
         <h3 data-en="Prompt Vault" data-zh="提示词库">Prompt Vault</h3>
         <p data-en="50+ battle-tested AI prompts for content creators." data-zh="50+经过实战验证的AI提示词。">50+ battle-tested AI prompts for content creators.</p>
         <ul class="feat-list">
@@ -182,7 +189,7 @@ footer p{font-size:0.82rem;color:#6b7280}
         <a href="#buy" class="cta-btn" style="width:100%;text-align:center" onclick="selectProduct('Prompt Vault',19)" data-en="Get Prompt Vault" data-zh="获取提示词库">Get Prompt Vault</a>
       </div>
       <div class="prod-card">
-        <div class="prod-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 3v18"/></svg></div>
+        <div class="prod-icon-wrap"><i data-lucide="layout-grid"></i></div>
         <h3 data-en="CreatorOS" data-zh="创作者工作台">CreatorOS</h3>
         <p data-en="All-in-one Notion workspace for content creators." data-zh="内容创作者的一站式 Notion 工作台。">All-in-one Notion workspace for content creators.</p>
         <ul class="feat-list">
@@ -300,7 +307,7 @@ footer p{font-size:0.82rem;color:#6b7280}
     </div>
     <div style="background:rgba(74,222,128,0.08);border:1px solid rgba(74,222,128,0.15);border-radius:6px;padding:0.7rem;margin-top:0.8rem;text-align:left">
       <p style="font-size:0.78rem;color:#4ade80;margin:0"><strong>After payment:</strong></p>
-      <p style="font-size:0.72rem;color:#9ca3af;margin:0.2rem 0 0">Send payment confirmation to get instant download links.</p>
+      <p style="font-size:0.72rem;color:#9ca3af;margin:0.2rem 0 0">Send payment confirmation to <a href="mailto:wwishao@gmail.com" style="color:var(--gold-light)">wwishao@gmail.com</a> for instant download links.</p>
     </div>
     <button class="close-btn" onclick="closePay()">Close</button>
   </div>
@@ -308,7 +315,12 @@ footer p{font-size:0.82rem;color:#6b7280}
 
 <footer>
   <div class="container">
-    <p>&copy; 2025 CreatorAI Toolkit</p>
+    <div style="display:flex;justify-content:center;gap:1.5rem;margin-bottom:1rem">
+      <a href="mailto:wwishao@gmail.com" style="color:#9ca3af;transition:color 0.2s" onmouseover="this.style.color='var(--gold-light)'" onmouseout="this.style.color='#9ca3af'"><i data-lucide="mail" style="width:20px;height:20px"></i></a>
+      <a href="https://twitter.com" style="color:#9ca3af;transition:color 0.2s" onmouseover="this.style.color='var(--gold-light)'" onmouseout="this.style.color='#9ca3af'"><i data-lucide="twitter" style="width:20px;height:20px"></i></a>
+      <a href="https://github.com/wwishao/creatorai" style="color:#9ca3af;transition:color 0.2s" onmouseover="this.style.color='var(--gold-light)'" onmouseout="this.style.color='#9ca3af'"><i data-lucide="github" style="width:20px;height:20px"></i></a>
+    </div>
+    <p>&copy; 2025 CreatorAI Toolkit · <a href="mailto:wwishao@gmail.com" style="color:var(--gold);text-decoration:none" data-en="wwishao@gmail.com" data-zh="wwishao@gmail.com">wwishao@gmail.com</a></p>
   </div>
 </footer>
 
@@ -338,6 +350,11 @@ function toggleLang(){
 }
 // Load saved language
 try{const saved=localStorage.getItem('lang');if(saved&&saved==='zh'){toggleLang()}}catch(e){}
+// Init Lucide icons
+if(typeof lucide!=='undefined'){lucide.createIcons()}
+// Re-init after language switch
+const origToggle=toggleLang;
+toggleLang=function(){origToggle();if(typeof lucide!=='undefined'){setTimeout(()=>lucide.createIcons(),50)}};
 </script>
 </body>
 </html>
